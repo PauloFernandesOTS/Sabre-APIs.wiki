@@ -42,7 +42,7 @@ To encrypt data when sending requests to Saber services and receiving responses 
 Messages [#](https://andreypolyak.github.io/sabre-apis-ru/introduction.html#%d1%81%d0%be%d0%be%d0%b1%d1%89%d0%b5%d0%bd%d0%b8%d1%8f)
 Messages sent using SOAP services must be wrapped in so-called. envelope (Envelope). A SOAP envelope must contain a message header (Header) and its body (Body).
 
-Copy
+`Copy
 SOAP envelope
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
   <SOAP-ENV:Header>
@@ -86,7 +86,7 @@ Example
   <SOAP-ENV:Body>
     <!-- Тело сообщения -->
   </SOAP-ENV:Body>
-</SOAP-ENV:Envelope>
+</SOAP-ENV:Envelope>`
 Data compression [#](https://andreypolyak.github.io/sabre-apis-ru/introduction.html#%d0%ba%d0%be%d0%bc%d0%bf%d1%80%d0%b5%d1%81%d1%81%d0%b8%d1%8f-%d0%b4%d0%b0%d0%bd%d0%bd%d1%8b%d1%85)
 Accept-EncodingTo speed up receiving responses from Saber services, it is recommended to enable gzip compression of responses by specifying a parameter with the value in the HTTP request headers gzip, deflate:
 
