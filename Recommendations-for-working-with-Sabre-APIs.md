@@ -43,3 +43,13 @@ severities is available on the Sabre Dev Studio [portal](https://developer.sabre
 [Postman ](https://www.postman.com/) is a popular free API testing tool. To make it easier to work with Sabre
 APIs, all examples from these recommendations are available as a Postman
 collection.
+
+LCC Content - Best Practices
+[EXTERNAL - Draft - Sabre Air Connect - Best practices.pdf](https://github.com/user-attachments/files/15766406/EXTERNAL.-.Draft.-.Sabre.Air.Connect.-.Best.practices.pdf)
+
+
+NDC Content - Sabre Offers and Orders APIS - Best Practices
+[Sabre Offers and Orders APIs user guide v1.6.pdf](https://github.com/user-attachments/files/15766458/Sabre.Offers.and.Orders.APIs.user.guide.v1.6.pdf)
+
+
+
