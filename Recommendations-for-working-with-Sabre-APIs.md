@@ -34,6 +34,7 @@ PCC settings can be changed by the agency itself in the terminal (using the term
 ## Authentication
 
 Two mechanisms can be used to authenticate with Sabre when using Sabre APIs:
+
 • sessions
 • access tokens
 
