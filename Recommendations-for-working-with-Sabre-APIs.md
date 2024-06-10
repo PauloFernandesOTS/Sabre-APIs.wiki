@@ -1,6 +1,10 @@
-[Recommendations for Working with Sabre APIs.pdf](https://github.com/user-attachments/files/15757513/Recommendations.for.Working.with.Sabre.APIs.pdf)
 
 # Introduction
+
+This document consolidates information on a variety of topics relevant to developers and agents. It serves as an extension to Sabre’s existing resources, providing recommendations for effectively working with Sabre APIs.
+
+[Recommendations for Working with Sabre APIs.pdf](https://github.com/user-attachments/files/15757513/Recommendations.for.Working.with.Sabre.APIs.pdf)
+
 
 ## Beggining of Work
 
