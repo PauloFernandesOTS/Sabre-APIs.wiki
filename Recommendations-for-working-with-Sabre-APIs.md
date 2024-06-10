@@ -36,7 +36,7 @@ Two mechanisms can be used to authenticate with Sabre when using Sabre APIs:
 ## List of services
 
 This section provides a list of services used in these recommendations. A complete list of Sabre
-severities is available on the Sabre Dev Studio portal .
+severities is available on the Sabre Dev Studio [portal](https://developer.sabre.com/) .
 
 ## Postman collection
 
