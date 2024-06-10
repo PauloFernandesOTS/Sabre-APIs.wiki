@@ -40,6 +40,6 @@ severities is available on the Sabre Dev Studio portal .
 
 ## Postman collection
 
-Postman is a popular free API testing tool. To make it easier to work with Sabre
+[Postman ](https://www.postman.com/) is a popular free API testing tool. To make it easier to work with Sabre
 APIs, all examples from these recommendations are available as a Postman
 collection.
