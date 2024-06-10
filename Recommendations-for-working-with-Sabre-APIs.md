@@ -6,7 +6,7 @@ This document consolidates information on a variety of topics relevant to develo
 [Recommendations for Working with Sabre APIs.pdf](https://github.com/user-attachments/files/15757513/Recommendations.for.Working.with.Sabre.APIs.pdf)
 
 
-## Beggining of Work
+## Beginning of Work
 
 The purpose of these recommendations is to describe the basic concepts and approaches when
 using Sabre APIs to build B2B and B2C solutions designed for booking airline tickets. Please
