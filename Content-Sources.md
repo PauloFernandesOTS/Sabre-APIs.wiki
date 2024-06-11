@@ -4,7 +4,7 @@ Airline Tariff Publishing Company. ATPCO is the world's leader in the collection
 
 One of its unique features is an Automated Rules product. It permits a CRS/GDS to automatically load its pricing rule data tables without significant human intervention, thereby allowing new fares to be sold in the marketplace in the shortest possible time.
 
-# NDC - New Distribution Channel 
+# NDC - New Distribution Capability
 
 NDC (New Distribution Capability) is a travel industry-supported program (NDC Program) launched by IATA for the development and market adoption of a new, XML-based data transmission standard (NDC Standard).
 
