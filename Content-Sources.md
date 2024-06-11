@@ -20,19 +20,22 @@ For of most of these LCCs advanced purchase is 180 days, and this could dynamica
 
 • Post booking services soon will be available (Q3/Q4 2024). Post booking services means transactions on a
 purchased reservation.
+
 • Currently for Sabre Air Connect only credit card is supported as form of payment.
+
 • It will depend per airline, which Credit/Debit card types are accepted.
+
 • Suggested in booking flow references to add 3DOCs as part of mandatory info.
 
 Most of the airlines require date of birth, gender, passport, and Nationality details to allow purchase. In case
 the airline requires so and the customer did not add into the booking, ticketing will be rejected by the airline
 and a message will be received indicating DOB required.
 
-Note: Sabre PNR mandatory fields such as Name, itinerary, phone, ticketing time limit etc
-➢ E-mail Address
-➢ Credit or Debit card data
-➢ Credit Card Holder Details CC/
-Suggested to add 3DOCS (DOB, gender, passport, Nationality)
+**Note**: Sabre PNR mandatory fields such as Name, itinerary, phone, ticketing time limit etc
+➢###  E-mail Address
+### ➢ Credit or Debit card data
+### ➢ Credit Card Holder Details CC/
+### Suggested to add 3DOCS (DOB, gender, passport, Nationality)
 
 
 In the table below, you will find info, for LCC airlines which requires DOB/docs to complete the LCC booking. Please be aware, this info it is based on testing conducted in lower environments and is subject to changes, especially in production.
