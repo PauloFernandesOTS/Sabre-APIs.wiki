@@ -32,10 +32,10 @@ the airline requires so and the customer did not add into the booking, ticketing
 and a message will be received indicating DOB required.
 
 **Note**: Sabre PNR mandatory fields such as Name, itinerary, phone, ticketing time limit etc
-➢###  E-mail Address
-### ➢ Credit or Debit card data
-### ➢ Credit Card Holder Details CC/
-### Suggested to add 3DOCS (DOB, gender, passport, Nationality)
+**➢ E-mail Address**
+**➢ Credit or Debit card data**
+**➢ Credit Card Holder Details CC/**
+   **Suggested to add 3DOCS (DOB, gender, passport, Nationality)**
 
 
 In the table below, you will find info, for LCC airlines which requires DOB/docs to complete the LCC booking. Please be aware, this info it is based on testing conducted in lower environments and is subject to changes, especially in production.
