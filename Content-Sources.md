@@ -102,8 +102,7 @@ td
 </style>
 </head>
 
-<body link="#0563C1" vlink="#954F72" lang=EN-US style='tab-interval:.5in;
-word-wrap:break-word'>
+
 
 
 Carrier | Test Route | Mandatory pax data
