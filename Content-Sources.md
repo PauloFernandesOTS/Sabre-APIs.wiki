@@ -4,36 +4,51 @@
 
 
 NDC Capabilities Highlights
---
+
 MULTI-PASSENGER   / TYPE​
+
  
 SHOP \|   complex itineraries and offers by bound​
+
  
 PRICE \|   reprice​
+
  
 BOOK​
+
  
 PAY \|   Deferred payment model​
+
  
 CANCEL​
+
  
 VOID​
+
  
 REFUND​
+
  
 VOL.   EXCHANGE \| Deferred Payment​
+
  
 CANCEL TICKET   & RETAIN VALUE​
+
  
 USE RETAINED   VALUE AGAINST NEW ORDER​
+
  
 SEATS \| Shop, book, pay, cancel, void, refund​
+
  
 ENHANCED ORDER   SYNCHRONIZATION​
+
  
 MIXED CONTENT   PNR ​
+
  
 BACK   OFFICE \| IUR​
+
 
 
 
