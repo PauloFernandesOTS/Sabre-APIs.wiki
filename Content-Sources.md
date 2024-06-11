@@ -1,7 +1,12 @@
 # ATPCO - Traditional FSC - Edifact
 
+Airline Tariff Publishing Company. ATPCO is the world's leader in the collection and distribution of airline fare and fare-related data. It collects this information from more than 450 airlines worldwide and distribute it to global distribution systems (GDS) such as Amadeus, Travelport, and Sabre; online travel agents (Expedia and ITA); and other computer reservation systems (CRS). ATPCO makes this process more efficient by permitting each airline to submit and distribute its information through its systems, thereby giving each CRS/GDS the opportunity for a single source of fare-related data. 
+
+One of its unique features is an Automated Rules product. It permits a CRS/GDS to automatically load its pricing rule data tables without significant human intervention, thereby allowing new fares to be sold in the marketplace in the shortest possible time.
+
 # NDC - New Distribution Channel 
 
+NDC (New Distribution Capability) is a travel industry-supported program (NDC Program) launched by IATA for the development and market adoption of a new, XML-based data transmission standard (NDC Standard).
 
 NDC Capabilities Highlights
 
