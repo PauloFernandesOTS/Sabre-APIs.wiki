@@ -4,6 +4,37 @@
 
 # LCC - Low Cost Carriers
 
+LCCs stands for Low-Cost Carriers. There are numerous Sabre Instant Purchase carriers which are also known as LCCs. Instant Purchase enables direct payment to the carrier and seamlessly integrates into the travel agency's back-office accounting system.
+This solution allows you to shop, book and fulfill Air Extras, such as bags, seats, etc.
+
+## Agency Activation
+
+Today agency activation is done upon request from Agency account manager, or OTS team. This means that PCC/TJR will need to be updated to have the XML airline active, to be able to shop, book and fulfill this content.
+
+Product Management is working on global agency activation, meaning all PCCs/TJRs will be updated to have these XML airlines active, and be able to shop, book and fulfill this content.  
+a.	PCCs/TJR set up process with TJR team.
+
+## Creating LCC Sabre booking
+
+For of most of these LCCs advanced purchase is 180 days, and this could dynamically vary per airline.
+
+• Post booking services soon will be available (Q3/Q4 2024). Post booking services means transactions on a
+purchased reservation.
+• Currently for Sabre Air Connect only credit card is supported as form of payment.
+• It will depend per airline, which Credit/Debit card types are accepted.
+• Suggested in booking flow references to add 3DOCs as part of mandatory info.
+
+Most of the airlines require date of birth, gender, passport, and Nationality details to allow purchase. In case
+the airline requires so and the customer did not add into the booking, ticketing will be rejected by the airline
+and a message will be received indicating DOB required.
+
+Note: Sabre PNR mandatory fields such as Name, itinerary, phone, ticketing time limit etc
+➢ E-mail Address
+➢ Credit or Debit card data
+➢ Credit Card Holder Details CC/
+Suggested to add 3DOCS (DOB, gender, passport, Nationality)
+
+
 In the table below, you will find info, for LCC airlines which requires DOB/docs to complete the LCC booking. Please be aware, this info it is based on testing conducted in lower environments and is subject to changes, especially in production.
 
 
@@ -26,8 +57,7 @@ N0 | BKKOSL | DOB, gender
 Z0 | LONMIA | DOB, gender
 3F | LEDEVN | DOB, gender,   nationality
 5F | RMOMUC | DOB, gender,   nationality
-  | AMSCUR | DOB, gender
-CD |   |  
+CD | AMSCUR | DOB, gender
 H4 | CLJDUB | DOB, gender,   nationality
 6E | DELHGI | gender
 MZ | AXJFUK | DOB, gender
